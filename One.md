@@ -1,3 +1,3 @@
 One-one-one...
 
-And [two]!
+And [two](/k3dz0r/solutions/wiki/Two)!

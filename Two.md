@@ -1,3 +1,3 @@
 Two indeed.
 
-[Three] is possible.
+[Three](/k3dz0r/solutions/wiki/Three) is possible.
