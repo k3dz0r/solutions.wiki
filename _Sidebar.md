@@ -2,4 +2,4 @@
 
 [two](/k3dz0r/solutions/wiki/Two)
 
-[three]
+[three](/k3dz0r/solutions/wiki/Three)
