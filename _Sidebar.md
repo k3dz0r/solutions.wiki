@@ -1,5 +1,5 @@
-[one](/wiki/One)
+[one](/k3dz0r/solutions/wiki/One)
 
-[two](https://github.com/k3dz0r/solutions/wiki/Two)
+[two](/k3dz0r/solutions/wiki/Two)
 
 [three]
